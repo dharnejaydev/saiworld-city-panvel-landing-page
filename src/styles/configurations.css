@@ -2258,16 +2258,78 @@
 
 
 
-/* Remove standalone ornament elements inside heading */
 
-.config-section .config-heading > span,
+/* CENTERED PREMIUM PRICE BANNER */
 
-.config-section .config-heading .ornament,
+.config-price-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
 
-.config-section .config-heading .star,
+  width: fit-content;
+  max-width: calc(100% - 30px);
+  margin: 35px auto 42px;
+  padding: 20px 38px;
 
-.config-section .config-heading .decoration {
+  background: #F8E8E9;
+  border: 1px solid #E8CBCD;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(90, 16, 21, 0.07);
 
-  display: none !important;
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+}
 
+.config-price-label {
+  color: #713434;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.config-price-divider {
+  width: 2px;
+  height: 36px;
+  background: #B77C80;
+}
+
+.config-price-text {
+  color: #514447;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.config-price-highlight strong {
+  color: #5A1015;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .config-price-highlight {
+    gap: 9px;
+    padding: 15px 16px;
+    margin: 24px auto 30px;
+    max-width: calc(100% - 24px);
+  }
+
+  .config-price-label {
+    font-size: 19px;
+  }
+
+  .config-price-divider {
+    height: 27px;
+  }
+
+  .config-price-text {
+    font-size: 16px;
+  }
+
+  .config-price-highlight strong {
+    font-size: 25px;
+  }
 }
